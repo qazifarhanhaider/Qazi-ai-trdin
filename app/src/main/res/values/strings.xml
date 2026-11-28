@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Kazi AI</string>
+    <string name="accessibility_service_description">Kazi AI اس سروس کو صرف آپ کے واضح حکم پر اسکرین پڑھنے، رابطے تلاش کرنے، سکرول کرنے اور آپ کی تصدیق کے بعد بٹن دبانے یا میسج ٹائپ کرنے کے لیے استعمال کرتا ہے۔</string>
+    <string name="notification_channel_assistant_name">Kazi AI Assistant Service</string>
+    <string name="notification_channel_assistant_desc">Floating AI Voice Icon اور پس منظر سروس کی فعال اطلاع</string>
+    <string name="nav_dashboard">ہوم</string>
+    <string name="nav_trading">ٹریڈنگ</string>
+    <string name="nav_control">کنٹرول</string>
+    <string name="nav_settings">سیٹنگز</string>
+    <string name="trading_disclaimer">اہم انتباہ: یہ تجزیہ صرف اسکرین پر نظر آنے والے تکنیکی اشاروں پر مبنی ہے۔ 5 سیکنڈ کی کینڈل کی سمت کی کوئی ضمانت نہیں ہے اور یہ مالی مشورہ نہیں ہے۔</string>
+</resources>

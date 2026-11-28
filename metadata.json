@@ -1,0 +1,6 @@
+{
+  "name": "Kazi AI",
+  "description": "Voice-controlled Android AI assistant with floating overlay, screen analysis, device automation, and trading chart insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
